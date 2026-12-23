@@ -434,6 +434,3 @@ Sub SUM
 End Sub
 
 Console.WriteLine(DET,tri,ONE,Square,Pyramid,DETtri,triDET,ONEsquare,squareONE,oppoPyramid,dimPyramid)
-
-
-
